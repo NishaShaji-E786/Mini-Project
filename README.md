@@ -1,4 +1,4 @@
-# Mini-Project--Phase-1
+# Mini-Project
 
 Project Title: Zomato Restaurant Market Analysis 
 

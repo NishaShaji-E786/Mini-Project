@@ -11,3 +11,4 @@ A) Data Cleaning & Preparation
 
 B) Exploratory Analysis (PivotTables & PivotCharts)
 
+Tools Used: Power BI (Phase 2)

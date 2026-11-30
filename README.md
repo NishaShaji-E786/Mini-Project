@@ -17,5 +17,5 @@ A) Data preparation
 
 B) Created KPIs
 
-Dashboard and Visuals
+C) Dashboard and Visuals
 

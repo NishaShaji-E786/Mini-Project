@@ -1,21 +1,12 @@
-# Zomato Restaurant Analysis
+🍽️ Zomato Restaurant Market Analysis (Excel & Power BI)
 
-Project Title: Zomato Restaurant Market Analysis 
 
-Tools Used: Microsoft Excel (Phase 1) 
+🎯 Business Objective: Analyse restaurant distribution, pricing tiers, cuisine popularity, and service availability (online delivery and table booking) across cities to identify key drivers of higher customer ratings.
 
-Business Objective: Analyse restaurant distribution, pricing tiers, cuisine popularity, and service availability (online delivery and table booking) across cities to identify key drivers of higher customer ratings.
-Phase 1: Microsoft Excel
+🛠️ Tools Used:
 
-A) Data Cleaning & Preparation
+**Microsoft Excel:** Data cleaning, duplicate removal, currency/header standardization, string extraction (`LEFT`, `FIND`, `SUBSTITUTE`), PivotTables, and PivotCharts.
 
-B) Exploratory Analysis (PivotTables & PivotCharts)
+* **Microsoft Power BI:** Power Query transformations, DAX measures, interactive Country slicers, Bubble Map, Bar Charts, Pie Chart, and Donut Chart,Created KPIs.
 
-Tools Used: Power BI (Phase 2)
-
-A) Data preparation
-
-B) Created KPIs
-
-C) Dashboard and Visuals
 
